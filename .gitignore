@@ -1,0 +1,3 @@
+*.o
+*.out
+memory_allocator
